@@ -69,8 +69,6 @@ python-dateutil==2.9.0.post0
     #   pandas
 pywin32==312 ; sys_platform == 'win32'
     # via integrating-excel-and-python-for-business
-pyyaml==6.0.3
-    # via integrating-excel-and-python-for-business
 scipy==1.18.1
     # via
     #   formulaic

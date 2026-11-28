@@ -14,28 +14,9 @@ Python can read Excel files easily using the `pandas` library, which wraps the `
 
 Medium article: [Integrating Excel and Python for Business Analytics](https://medium.com/@kylejones_47003/integrating-excel-and-python-for-business-analytics-53281e2985e2)
 
-## Project Structure
+## How to run
 
-```
-.
-├── README.md           # This file
-├── main.py            # Main entry point
-├── config.yaml        # Configuration file
-├── requirements.txt   # Python dependencies
-├── src/               # Core functions
-│   ├── core.py        # Excel-Python integration functions
-│   └── plotting.py    # Tufte-style plotting utilities
-├── tests/             # Unit tests
-├── data/              # Data files
-└── images/            # Generated plots and figures
-```
-
-## Configuration
-
-Edit `config.yaml` to customize:
-- Excel file path and sheet name
-- Synthetic data generation
-- Output settings
+The article's code is in `article.md`. Its snippets use `pandas` and `openpyxl` to read and write `.xlsx` files; `uv sync` installs the dependencies.
 
 ## Excel Integration
 
@@ -47,7 +28,6 @@ Features:
 
 ## Caveats
 
-- By default, generates synthetic data for demonstration.
 - Requires openpyxl for Excel file handling.
 - Excel file format must be .xlsx.
 
