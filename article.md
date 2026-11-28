@@ -172,7 +172,7 @@ model = ExponentialSmoothing(df["Sales"], trend="add", seasonal="add", seasonal_
 fit = model.fit()
 future = fit.forecast(6)
 forecast_df = pd.DataFrame({
-    "Month": pd.date_range(start="2024-07-01", periods=6, freq="M"),
+    "Month": pd.date_range(start="2024-07-01", periods=6, freq="ME"),
     "Forecast": future
 })
 forecast_df.to_excel("sales_forecast.xlsx", index=False)
