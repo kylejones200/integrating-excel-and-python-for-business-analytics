@@ -10,6 +10,8 @@ dependencies = [
     "pandas>=3.0.3",
     "pytest>=9.0.3",
     "pyyaml>=6.0.3",
+    "statsmodels>=0.14.6",
+    "pywin32>=306; sys_platform == 'win32'",
 ]
 
 [tool.pytest.ini_options]
